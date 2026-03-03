@@ -1,0 +1,11 @@
+O que é uma variável? Uma variável e um espaço na memoria usada para armazenar um valor numero e texto que pode ser utilizado depois no còdigo.
+Diferença entre let, var e const. 
+var: forma antiga de declarar variável. Tem escopo de função e pode ser redeclarada.
+let: forma moderna. Tem escopo de bloco e pode ter seu valor alterado.
+const: também tem escopo de bloco, mas seu valor não pode ser alterado após a declaração.
+O que é uma função? Uma função é um bloco de código que executa uma tarefa específica.
+O que é um array? Um array é uma lista ordenada de valores.
+O que é um objeto? Um objeto guarda informações em formato de chave: valor.
+O que é uma condição (if/else)? Uma condição permite executar código apenas se algo for verdadeiro.
+O que é um laço de repetição? Um laço executa um bloco de código várias vezes.
+O que é JSON? É um formato de texto usado para trocar dados entre sistemas.
